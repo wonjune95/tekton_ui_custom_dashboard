@@ -274,7 +274,7 @@ spec:
             type: string
         steps:
           - name: create-results
-            image: docker.io/library/alpine:3.20.3@sha256:beefdbd8a1da6d2915566fde36db9db0b524eb737fc57cd1367effd16dc0d06d
+            image: docker.io/library/alpine:3.25.1@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e
             env:
               - name: RELEASE_BUCKET
                 value: $(params.releaseBucket)
